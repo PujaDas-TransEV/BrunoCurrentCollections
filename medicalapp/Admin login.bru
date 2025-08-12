@@ -1,0 +1,16 @@
+meta {
+  name: Admin login
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:5000/admins/login
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  email: transmogrify08+10@outlook.com
+  password: testtest
+}

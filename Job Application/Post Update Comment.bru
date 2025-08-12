@@ -1,0 +1,18 @@
+meta {
+  name: Post Update Comment
+  type: http
+  seq: 10
+}
+
+put {
+  url: http://localhost:7000/posts/updatecomment
+  body: json
+  auth: none
+}
+
+body:json {
+  {"commentId":"163aa9c9-7891-408e-b7a1-c91fa34b6b94",
+          "userid":"5dc95ccd-9bf6-430b-a7d4-5632386ba21a",
+          "content":"hello sir"
+  }
+}

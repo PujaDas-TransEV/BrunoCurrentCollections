@@ -1,0 +1,20 @@
+meta {
+  name: Submit a Job application
+  type: http
+  seq: 23
+}
+
+post {
+  url: http://0000:7000/application/apply
+  body: multipartForm
+  auth: none
+}
+
+headers {
+  Authorization: Bearer c8aff1b90fc34903a00a69de7ce9974d:ccdfdd0737d8ad23c945ca58f57e0f2fcb278533a66708bd7914f3725eb4c608e415712106c0eaae533541a561f93f16b308264c7a98fe160564fd720cadd245a1880184e5d7fa7d69504095ba78a37d2e6fd9c8d3456e8dec30882c31e4fb354b80b5115efb10feb40fcdcc138fa2f956d15f76b0d759a0c05011d68aebc09c13d4e0d5c8c5ed5dea749dc753e0d265a353ad8cab769b57f17ac4828f02ac83d32375b362db9412e0cfed3a0d8423b6947e7fc19ec4d579b219ce99d57db6b3
+}
+
+body:multipart-form {
+  jobPostingId: 0b44477c-e2c1-4aaa-9c08-1ce0175d3ef9
+  attachments: @file(C:\Users\trans\Downloads\DRESS CODE_PDF.pdf)
+}

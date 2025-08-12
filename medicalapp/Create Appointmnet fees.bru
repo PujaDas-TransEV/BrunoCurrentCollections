@@ -1,0 +1,16 @@
+meta {
+  name: Create Appointmnet fees
+  type: http
+  seq: 124
+}
+
+post {
+  url: http://192.168.0.106:5000/createappointmentfees
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  doctoremail: transmogrify08+3@Lifecare.com
+  appointmentfees: 2000
+}

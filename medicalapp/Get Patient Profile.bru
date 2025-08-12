@@ -1,0 +1,15 @@
+meta {
+  name: Get Patient Profile
+  type: http
+  seq: 12
+}
+
+post {
+  url: http://localhost:5000/patients/profile/getbyid
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  patientid: ac5c4afb-13d5-4d2e-a2ee-2d5d18212521
+}

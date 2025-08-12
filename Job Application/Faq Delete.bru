@@ -1,0 +1,17 @@
+meta {
+  name: Faq Delete
+  type: http
+  seq: 53
+}
+
+delete {
+  url: http://localhost:7000/faqs/faqdelete
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "faqid":"edb544b5-2d25-47ca-945b-d94c5ac4a0a4"
+  }
+}

@@ -1,0 +1,29 @@
+meta {
+  name: Verify Payment
+  type: http
+  seq: 35
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/payments/verifypayment
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "razorpaypaymentid": "order_QJC68pMCnKj8I8",
+    "user_id": "d6e4eff7-0ae9-4deb-8220-cd04be74f013",
+    "products": [
+      {
+        "productid": "f5fbe986-b5ea-40fa-8abf-50c20aae87c2",
+        "price": 7412
+      },
+      {
+        "productid": "72cb72a1-acaf-4b42-82eb-ac6f6ba376e5",
+        "price": 2912
+      }
+    ]
+  }
+  
+}

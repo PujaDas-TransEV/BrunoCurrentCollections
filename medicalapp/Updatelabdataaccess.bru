@@ -1,0 +1,17 @@
+meta {
+  name: Updatelabdataaccess
+  type: http
+  seq: 99
+}
+
+post {
+  url: http://localhost:5000/patientops/labdataaccessupdate
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientid: 77969ec8-fa80-409d-8cea-3e5eecde0a29
+  labid: 1bc65108-0942-4150-b6d1-078b4608ccce
+  guestaccess: yes
+}

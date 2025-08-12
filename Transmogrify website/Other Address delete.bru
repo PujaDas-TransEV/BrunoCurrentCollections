@@ -1,0 +1,19 @@
+meta {
+  name: Other Address delete
+  type: http
+  seq: 71
+}
+
+delete {
+  url: http://192.168.0.106:8000/users/address/Other?custom_name=new
+  body: none
+  auth: inherit
+}
+
+params:query {
+  custom_name: new
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNGZkNzI3MTktZTBkZi00MTBjLTkwZTctYmRhZDFhMDQxZjA2IiwiZXhwIjoxNzQ2Njk0MDAzfQ._tO-3AUB0qoxAfJ62aa45QH0147oMqQqUOuMbnAefEc
+}

@@ -1,0 +1,11 @@
+meta {
+  name: Get all orders
+  type: http
+  seq: 59
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/order/allorderdata
+  body: none
+  auth: inherit
+}

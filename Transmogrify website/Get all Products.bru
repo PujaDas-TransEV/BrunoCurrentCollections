@@ -1,0 +1,15 @@
+meta {
+  name: Get all Products
+  type: http
+  seq: 22
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/products/all
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0MTcwMjgwfQ.bpsvyaNrYBw50GLhKhNaeYvAMwYOKuQooKFHzq9AafU
+}

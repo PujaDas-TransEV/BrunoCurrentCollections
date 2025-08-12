@@ -1,0 +1,15 @@
+meta {
+  name: Delete Profile
+  type: http
+  seq: 13
+}
+
+post {
+  url: http://localhost:5000/patientops/deleteprofile
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  patientid: 0332cc48-b228-439b-8cc5-548d2b1d00a7
+}

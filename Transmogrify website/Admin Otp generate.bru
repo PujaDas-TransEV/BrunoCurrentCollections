@@ -1,0 +1,19 @@
+meta {
+  name: Admin Otp generate
+  type: http
+  seq: 61
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/admin/otp/generate
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "id":"f64b058a-af3a-4903-b28a-577c992a709b",
+    "purpose":"Mail Verification"
+    
+  }
+}

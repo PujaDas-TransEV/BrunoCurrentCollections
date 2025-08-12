@@ -1,0 +1,19 @@
+meta {
+  name: Admin Signup
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:5000/admins/signup
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  name: Puja
+  email: transmogrify08+10@outlook.com
+  password: testtest
+  confirm_password: testtest
+  otp: 305503
+}

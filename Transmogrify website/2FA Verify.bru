@@ -1,0 +1,22 @@
+meta {
+  name: 2FA Verify
+  type: http
+  seq: 46
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/users/2fa/verify
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYTM2MjAwNDEtYWM3Mi00NjMxLTg3YzEtZjMxNjYyYjFhYTA1IiwiZXhwIjoxNzQ0NjkyMjAwfQ.DVZdNfFRmpLGViV7sr8hqsODDmiayomEjF0BhByAys4
+}
+
+body:json {
+  {
+    "email":"transmogrify08+12@outlook.com",
+    "otp_code":"3af9cb"
+  }
+}

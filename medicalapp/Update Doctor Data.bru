@@ -1,0 +1,18 @@
+meta {
+  name: Update Doctor Data
+  type: http
+  seq: 21
+}
+
+post {
+  url: http://localhost:5000/doctors/updatedata
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorid: ac75030c-391d-449f-8ccf-2b21ac88c1f0
+  fullname: Susmita Dey
+  yoe: 3
+  qualification: MD
+}

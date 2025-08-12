@@ -1,0 +1,18 @@
+meta {
+  name: Post delete Comment
+  type: http
+  seq: 9
+}
+
+post {
+  url: http://localhost:7000/posts/deletecomment
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "commentId":"2c367077-10f1-4997-93c9-c121c620e341",
+          "userId":"5dc95ccd-9bf6-430b-a7d4-5632386ba21a"
+  }
+}

@@ -1,0 +1,22 @@
+meta {
+  name: Create a Repost
+  type: http
+  seq: 54
+}
+
+post {
+  url: http://localhost:7000/posts/{postId}/repost
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer bf5e9ade74458805384a1882cd9166de:217232681ce2cef92b9c3a8e6f5e959dde3e4f3d651677fb8524ae9537e08b7f7f924e7275f4e55868a6637d30de00708e37ad73953842c11fda2874b7a2b780ead1a770913a6dfd17ce29cde60f0f8fad6d94282632f059d90ee62978d57220aac388317c941e0fcc0e538433275317c5401529bdedfe1714752f55f194efa5ba13edb79527e05f6087607d90608c408810461e6e073a852dee675949f62e6d98fd43d73b3209055fd2cc6ff182d807a32436d793a4e3624ea5a263acb43cb4
+}
+
+body:json {
+  {
+    "originalPostId": "9e8c0136-6c7a-44ec-8d4a-477a6f894e36",
+    "postVisibility": "OnlyMe"
+  }
+}

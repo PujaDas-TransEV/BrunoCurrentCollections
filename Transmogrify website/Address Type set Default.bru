@@ -1,0 +1,19 @@
+meta {
+  name: Address Type set Default
+  type: http
+  seq: 41
+}
+
+patch {
+  url: http://{{BASE_URL_AND_PORT}}/users/address/Other/set-default?custom_name=other2
+  body: json
+  auth: inherit
+}
+
+params:query {
+  custom_name: other2
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNGZkNzI3MTktZTBkZi00MTBjLTkwZTctYmRhZDFhMDQxZjA2IiwiZXhwIjoxNzQ2Njc5NDA2fQ.HNCxJGzEkawXijo1XhOPSxsMLzC0Y2ebGutfIMGuIQo
+}

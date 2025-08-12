@@ -1,0 +1,18 @@
+meta {
+  name: Update Appointment Details
+  type: http
+  seq: 33
+}
+
+post {
+  url: http://localhost:5000/update/appoinment
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  appoinid: 99b08e97-0efc-4703-b084-b814e9571d00
+  appoinmenttime: 2025-03-10  15:00:00
+  appointmentdetails: ohuihjojoijiio
+  appoinmentstatus: confirmed
+}

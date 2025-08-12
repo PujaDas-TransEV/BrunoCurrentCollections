@@ -1,0 +1,28 @@
+meta {
+  name: create  medical survey
+  type: http
+  seq: 94
+}
+
+post {
+  url: http://localhost:5000/ops/createmsurvey
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  surveyor_name: arup
+  surveyor_contact: 7412365896
+  housenumber: h123
+  wardnumber: 12
+  membercount: 2
+  gurdian_of_the_house: selly
+  number_of_sick_persons: 1
+  name_of_the_sick_persons: sohel
+  reason_of_sickness: fever
+  medical_remedy: paracetamol
+  district: medinipur
+  localaddress: medinipur
+  ps_name: dsapur
+  pincode: 125412
+}

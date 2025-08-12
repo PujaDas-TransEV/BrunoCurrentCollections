@@ -1,0 +1,24 @@
+meta {
+  name: Buy Now
+  type: http
+  seq: 72
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/buynow
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "user_id": "4fd72719-e0df-410c-90e7-bdad1a041f06",
+    "product_id": "698a9d01-6649-4133-9df5-4690851f41b1",
+    "address_id": "3e7f351f-7021-4dba-a64f-892e74c9c26c",
+    "quantity": 1,
+    "price": 47000.0,
+    "payment_method": "Cash",
+    "order_status": "Pending"
+  }
+  
+}

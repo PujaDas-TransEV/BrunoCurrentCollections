@@ -1,0 +1,23 @@
+meta {
+  name: Delete Feedback
+  type: http
+  seq: 101
+}
+
+post {
+  url: http://localhost:5000/ops/deleteappsurvey
+  body: multipartForm
+  auth: inherit
+}
+
+body:json {
+  {
+    "uid": "38cacc4a-898e-434a-bf0c-8b8cf935aff6"
+    
+  }
+  
+}
+
+body:multipart-form {
+  uid: 38cacc4a-898e-434a-bf0c-8b8cf935aff6
+}

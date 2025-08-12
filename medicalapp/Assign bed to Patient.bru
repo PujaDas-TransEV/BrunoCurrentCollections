@@ -1,0 +1,17 @@
+meta {
+  name: Assign bed to Patient
+  type: http
+  seq: 53
+}
+
+post {
+  url: http://localhost:5000/ops/patientadmit
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+   ward_id: 47892991-3c50-41a2-94d0-1d8aeed10812
+  room_id: 0b529ca1-3ddf-44fe-a31a-fd5acbb8c9b9
+  patientid: ac5c4afb-13d5-4d2e-a2ee-2d5d18212521
+}

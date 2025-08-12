@@ -1,0 +1,19 @@
+meta {
+  name: Doctor Leave Update
+  type: http
+  seq: 20
+}
+
+post {
+  url: http://localhost:5000/doctors/leaveupdate
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  leaveid: 0933d68c-cf00-4d2f-be20-88f271754e23
+  leavefrom: 15.10.2025
+  leaveto: 25.10.2025
+  reason: travelling delhi
+  status: Approve
+}

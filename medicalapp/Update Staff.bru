@@ -1,0 +1,26 @@
+meta {
+  name: Update Staff
+  type: http
+  seq: 66
+}
+
+post {
+  url: http://localhost:5000/staffops/updatestaff
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  staffid: f6f078a4-c027-40db-8f48-aaf532d4ae5e
+  staffname: Sima das
+  staffdetails: dsd
+  hos_gen_staffid: 46969
+  staffage: 32
+  staffgender: Female
+  staffdob: 10.2.1999
+  stafftype: Employer
+  staffcategory: Nursing
+  staffworkingstatus: Active
+  staffsalarytdate: 2.1.2025
+  staffpaymentstatus: Paid
+}

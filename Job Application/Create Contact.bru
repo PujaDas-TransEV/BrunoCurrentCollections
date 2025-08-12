@@ -1,0 +1,21 @@
+meta {
+  name: Create Contact
+  type: http
+  seq: 46
+}
+
+post {
+  url: http://localhost:7000/contact/savecontact
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "firstname": "Rama ",
+     "lastname": "Das",
+      "email": "transmogrify08+1@outlook.com",
+      "reasonofcontact": "Job Regarding Discussion",
+        "message": "Hi,when my job is parmanent"
+  }
+}

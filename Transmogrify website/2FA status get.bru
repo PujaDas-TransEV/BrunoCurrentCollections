@@ -1,0 +1,15 @@
+meta {
+  name: 2FA status get
+  type: http
+  seq: 44
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/users/2fa/status
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiODJhYWZkNTctZjAyYS00NzE3LWI0YTctZTBiYWU4MTI5Y2RiIiwiZXhwIjoxNzQ1MDQ1MDY5fQ.0fTeI3d4gflFgbdjv_CeNIgtC3Q7hCcA10VMHOc7MPM
+}

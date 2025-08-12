@@ -1,0 +1,15 @@
+meta {
+  name: Delete Room By id
+  type: http
+  seq: 57
+}
+
+post {
+  url: http://localhost:5000/ops/deleteroom
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  roomid: 7e5a258a-cda3-46c4-ae1c-fa4ae62fb1a7
+}

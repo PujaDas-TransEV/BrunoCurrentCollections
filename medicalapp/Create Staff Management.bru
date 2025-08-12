@@ -1,0 +1,25 @@
+meta {
+  name: Create Staff Management
+  type: http
+  seq: 64
+}
+
+post {
+  url: http://localhost:5000/ops/createstaff
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  staffname: ss
+  staffdetails: asxsc
+  hos_gen_staffid: 41323
+  staffage: 41
+  staffgender: Male
+  staffdob: 20.1.1999
+  stafftype: Worker
+  staffcategory: Ward Boy
+  staffworkingstatus: InActive
+  staffsalarytdate: 20.1.2024
+  staffpaymentstatus: Unpaid
+}

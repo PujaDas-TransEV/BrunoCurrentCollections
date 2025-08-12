@@ -1,0 +1,17 @@
+meta {
+  name: Id wise contact
+  type: http
+  seq: 48
+}
+
+post {
+  url: http://localhost:7000/contact/contactbyid
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "contactid":"3013a2e5-002b-4601-86dc-3a9431eff552"
+  }
+}

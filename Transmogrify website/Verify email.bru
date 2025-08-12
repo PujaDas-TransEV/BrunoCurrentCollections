@@ -1,0 +1,23 @@
+meta {
+  name: Verify email
+  type: http
+  seq: 16
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/users/otp/verify/email
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZDZlNGVmZjctMGFlOS00ZGViLTgyMjAtY2QwNGJlNzRmMDEzIiwiZXhwIjoxNzQ0NDU1MzM1fQ.D9pgNHVHvwDP_jcYcxQu6H42wB0TuoQUKhhzj2CZJ30
+}
+
+body:json {
+  { "email":"transmogrify08@outlook.com",
+    "otp_code":"eed6f7",
+   "purpose":"Mail Verification"
+   
+  }
+}

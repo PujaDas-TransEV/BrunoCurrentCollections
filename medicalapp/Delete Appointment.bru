@@ -1,0 +1,15 @@
+meta {
+  name: Delete Appointment
+  type: http
+  seq: 34
+}
+
+post {
+  url: http://localhost:5000/ops/appoinmentdelete
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  appoinid: 5d1cca91-be90-45bc-931c-37515899784f
+}

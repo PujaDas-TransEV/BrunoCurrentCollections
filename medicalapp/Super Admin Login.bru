@@ -1,0 +1,16 @@
+meta {
+  name: Super Admin Login
+  type: http
+  seq: 9
+}
+
+post {
+  url: http://localhost:5000/superadmin/login
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  email: transmogrify08+22@outlook.com
+  password: testtest
+}

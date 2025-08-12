@@ -1,0 +1,27 @@
+meta {
+  name: Patients Profile create
+  type: http
+  seq: 11
+}
+
+post {
+  url: http://localhost:5000/patients/profile/update
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  firstname: Shelly
+  lastname: das
+  age: 40
+  bloodgroup: B+
+  weight: 85
+  height: 7
+  gender: male
+  dob: 26/10/2000
+  phonenumber: 7895236471
+  address: kolkata
+  email: pujadas@gmail.com
+  patientid: b2419204-7664-4343-85df-6cfcb92717d2
+  profilepicture: @file(C:\Users\trans\Downloads\Admin.png)
+}

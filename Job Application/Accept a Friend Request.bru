@@ -1,0 +1,19 @@
+meta {
+  name: Accept a Friend Request
+  type: http
+  seq: 89
+}
+
+patch {
+  url: http://localhost:7000/networking/accept-friend-request
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 5b398627c763d3767c7bb27894b9830b:3c7ee1e0367b37002f83d1c27593ba6d8ff479b7f8c0d8db3f0626f830ba7c110838af6a4dd7345e718528dca34de84503bba556e287f34e0ddb32f243de2ea24553b03ffbb96549be75410974b12dbefab825f2c4b0e4d611ea6d304468b437e4e8c310f118ba2d7c24c016e2ee6ea473d9aeccd7637fae1f340aa51c75708ad28cf09bed0d01332ed2c1317108545127e8362260118e304cd80808a4515d2c8c330fe2dbd446578134e97aefb6773681a4269a52ba8c4b34bbcf2b6555443e
+}
+
+body:json {
+  {"requesterId":"f8c76ec4-0dc8-496c-b9e6-c1b323be8b9a"}
+}

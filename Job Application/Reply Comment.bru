@@ -1,0 +1,21 @@
+meta {
+  name: Reply Comment
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:7000/posts/replytocomment
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    
+    "userId":"5dc95ccd-9bf6-430b-a7d4-5632386ba21a",
+    "postId":"6fd9f912-8784-481e-98ed-9c99a955b471",
+    "content":"hello",
+   "parentId":"2c367077-10f1-4997-93c9-c121c620e341"
+  }
+}

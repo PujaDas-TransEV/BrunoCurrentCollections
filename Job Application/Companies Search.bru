@@ -1,0 +1,16 @@
+meta {
+  name: Companies Search
+  type: http
+  seq: 74
+}
+
+post {
+  url: http://localhost:7000/search/companies-search
+  body: json
+  auth: none
+}
+
+body:json {
+  { "query": "TechCorpx"
+  }
+}

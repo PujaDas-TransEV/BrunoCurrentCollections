@@ -1,0 +1,15 @@
+meta {
+  name: Get home care
+  type: http
+  seq: 74
+}
+
+post {
+  url: http://localhost:5000/management/gethomecarebyuid
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  homecareid: 43793646-be39-40df-86ec-2dcbf6e4ee2b
+}

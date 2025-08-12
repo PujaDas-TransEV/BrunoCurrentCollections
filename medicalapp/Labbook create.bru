@@ -1,0 +1,20 @@
+meta {
+  name: Labbook create
+  type: http
+  seq: 121
+}
+
+post {
+  url: http://192.168.0.106:5000/labbook
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  labbookname: malaria test
+  labbookdescription: cdxv
+  cause: vcd v
+  booking_time: 26.07.2025
+  doctor_reference: Alice Dey
+  email: pujadas@gmail.com
+}

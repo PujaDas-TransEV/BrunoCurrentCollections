@@ -1,0 +1,19 @@
+meta {
+  name: Get all company
+  type: http
+  seq: 76
+}
+
+post {
+  url: http://localhost:7000/companies/all
+  body: json
+  auth: none
+}
+
+body:json {
+  
+    {
+    "limit": "1-12"
+  }
+  
+}

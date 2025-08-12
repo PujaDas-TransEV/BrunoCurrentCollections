@@ -1,0 +1,19 @@
+meta {
+  name: Offer Letter Issue
+  type: http
+  seq: 96
+}
+
+post {
+  url: http://localhost:7000/application/issue-offer-letter/348f8047-738f-4ada-825c-1449079448cc
+  body: multipartForm
+  auth: none
+}
+
+headers {
+  Authorization: Bearer bddd34119d3a894996eefc5aff5feadc:6e0b1c9ec46cf3865b854aef7c4264b7a06f174a3d28a20f5f98e3580e3dfeece502396e3d26a843036fbd83206b812e7d0a4e075ef7d00fe9548bb0fe1cb37aa7a742e71bca87b78cafcb85938eaaf2a009668b7809555fb06491390d2ef27b7085f3068beeb5c2865007adc216fc2053d89a7a9f883b3ca1ad86000dccb7e0b9a585c4f53ab0d3efb9370a50b0458101549b9cad3b7aa908af747d0a49fe739576f9393730f70d83698303cbbab801d85f70f0b961414401f9d0e5a42e23e3
+}
+
+body:multipart-form {
+  file: @file(C:\Users\trans\Downloads\Job_Profile.pdf)
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Admin get view users
+  type: http
+  seq: 58
+}
+
+get {
+  url: http://192.168.0.106:8000/admin/view-users?limit=1-100
+  body: json
+  auth: inherit
+}
+
+params:query {
+  limit: 1-100
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0ODg4NDE4fQ.m5ijk4GnRXDsOVswm7EI5ZaIad1SYINtTdYaGc8dXbo
+}

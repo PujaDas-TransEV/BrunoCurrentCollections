@@ -1,0 +1,19 @@
+meta {
+  name: Faq create
+  type: http
+  seq: 50
+}
+
+post {
+  url: http://localhost:7000/faqs/faqcreate
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "faqquestion":"when my joining date will be?",
+    "faqdescription":"Joining Related question"
+  }
+  
+}

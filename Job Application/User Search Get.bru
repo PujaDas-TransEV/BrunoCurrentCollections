@@ -1,0 +1,17 @@
+meta {
+  name: User Search Get
+  type: http
+  seq: 73
+}
+
+post {
+  url: http://localhost:7000/search/usersearch
+  body: json
+  auth: none
+}
+
+body:json {
+  { 
+    "query": "Puja Das" 
+  }
+}

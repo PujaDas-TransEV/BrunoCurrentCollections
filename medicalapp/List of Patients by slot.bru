@@ -1,0 +1,16 @@
+meta {
+  name: List of Patients by slot
+  type: http
+  seq: 129
+}
+
+post {
+  url: http://192.168.0.106:5000/doctors/patients/by-datetime
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  doctorid: 9701b499-cc52-442b-a1eb-0e57a95bca2b
+  appoinmenttime: 2025-08-07 15:00
+}

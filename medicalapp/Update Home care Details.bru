@@ -1,0 +1,28 @@
+meta {
+  name: Update Home care Details
+  type: http
+  seq: 76
+}
+
+post {
+  url: http://localhost:5000/ops/updatehomecare
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientname: Puja Das
+  patientdetails: Blood Group: B+, Age: 23, Gender: female, DOB: 2001-09-26
+  patientphonenum: 8927850682
+  patinetaddress: kolkata
+  patientientguardian: Subrata Das
+  patientientguardianphno: 7412365896
+  patientid: 2bdcb98e-588c-46a3-9f1b-0f4456a6d429
+  timefrom: 2025-05-31 14:42:00
+  timeto: 2025-05-31 15:43:00
+  reason: xscf vgf b vgn
+  caretype: physiotherapy
+  homeuid: 6ac6b721-0c8d-48d2-aa22-e31f9ae69f2b
+  status: scheduled
+  attachments: @file(C:\Users\trans\Downloads\e1c2a718-60df-4c28-bb8e-237aa6a9881b_PERSON_5.png)
+}

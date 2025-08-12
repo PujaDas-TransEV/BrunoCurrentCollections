@@ -1,0 +1,20 @@
+meta {
+  name: Sign a user up
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/users/signup
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"Puja",
+    "email":"transmogrify08@outlook.com",
+    "password":"test",
+    "phone_number":"8927850682"
+  }
+}

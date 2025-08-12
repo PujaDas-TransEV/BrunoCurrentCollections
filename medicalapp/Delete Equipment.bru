@@ -1,0 +1,15 @@
+meta {
+  name: Delete Equipment
+  type: http
+  seq: 63
+}
+
+post {
+  url: http://localhost:5000/ops/deleteequipment
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  equipmentid: 241d74b3-ea40-46bf-9e80-16e75a23e0a8
+}

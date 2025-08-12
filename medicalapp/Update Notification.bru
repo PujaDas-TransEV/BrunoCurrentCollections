@@ -1,0 +1,20 @@
+meta {
+  name: Update Notification
+  type: http
+  seq: 105
+}
+
+post {
+  url: http://localhost:5000/notify/update
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  notificationtitle: fdfdg
+  notificationdescription: dfdf
+  notificationtype: special holiday
+  notificationadminid: 19b98ea4-9b28-4545-8e69-d7a21e4b39f9
+  notificationuid: 03d2a9b8-e43c-4e38-b752-0abc88382c12
+  notificationstatus: Inactive
+}

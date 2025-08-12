@@ -1,0 +1,23 @@
+meta {
+  name: Admin Search delisted
+  type: http
+  seq: 26
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/products/admin/search-delisted
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0MTcwMjgwfQ.bpsvyaNrYBw50GLhKhNaeYvAMwYOKuQooKFHzq9AafU
+}
+
+body:json {
+  {
+    "query": "Product",
+    "limit": "1-100"
+  }
+  
+}

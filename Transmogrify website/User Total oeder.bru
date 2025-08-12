@@ -1,0 +1,17 @@
+meta {
+  name: User Total oeder
+  type: http
+  seq: 56
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/analytics/user_total_spent_and_orders
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "user_id":"d6e4eff7-0ae9-4deb-8220-cd04be74f013"
+  }
+}

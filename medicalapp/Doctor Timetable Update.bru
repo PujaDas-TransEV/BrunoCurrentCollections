@@ -1,0 +1,30 @@
+meta {
+  name: Doctor Timetable Update
+  type: http
+  seq: 115
+}
+
+patch {
+  url: http://localhost:5000/doctors/updatedoctortimetable
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "doctorid": "72478478-a346-4164-993e-3c2331352b47",
+    "date": "2025-09-07",
+    "schedule": [
+      {
+        "start_time": "10:00",
+        "end_time": "11:00"
+      },
+      {
+        "start_time": "14:00",
+        "end_time": "16:00"
+      }
+    ]
+  
+  }
+  
+}

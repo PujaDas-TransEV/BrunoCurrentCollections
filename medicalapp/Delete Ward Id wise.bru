@@ -1,0 +1,15 @@
+meta {
+  name: Delete Ward Id wise
+  type: http
+  seq: 56
+}
+
+post {
+  url: http://localhost:5000/ops/deleteward
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  wardid: cdf93c6f-bcb0-4584-9978-824e514cd80a
+}

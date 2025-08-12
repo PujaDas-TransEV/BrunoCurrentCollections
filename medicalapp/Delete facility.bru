@@ -1,0 +1,15 @@
+meta {
+  name: Delete facility
+  type: http
+  seq: 46
+}
+
+post {
+  url: http://localhost:5000/facilityops/deletefacility
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  facilityid: 674c19f6-21fa-4706-8ea0-1abab15f9bde
+}

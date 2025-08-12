@@ -1,0 +1,15 @@
+meta {
+  name: Get Prescription by Doctor id
+  type: http
+  seq: 38
+}
+
+post {
+  url: http://localhost:5000/doctors/getprescribebydoctorid
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+   doctorid: de9a6623-5de8-43a2-98ed-51f27c76aa40
+}

@@ -1,0 +1,23 @@
+meta {
+  name: Emergency Service Update
+  type: http
+  seq: 119
+}
+
+post {
+  url: http://localhost:5000/emserviceupdate
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  emserviceid: c6904cdd-380f-4174-b7d7-830501a874a2
+  patientname: sukhen
+  patientemail: transmogrify08+20@outlook.com
+  patientphone: 7456985693
+  patientgurdianphone: 7896523658
+  priority: High
+  assigned_doctor: Alice Roy
+  patientstatus: treat
+  admissiontime: 10.07.2025 11 pm
+}

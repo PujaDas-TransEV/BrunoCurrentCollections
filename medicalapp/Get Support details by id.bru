@@ -1,0 +1,15 @@
+meta {
+  name: Get Support details by id
+  type: http
+  seq: 71
+}
+
+post {
+  url: http://localhost:5000/ops/getsupportdetails
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  supportid: 25466831-a86f-47bb-be23-affa545b34ed
+}

@@ -1,0 +1,17 @@
+meta {
+  name: cancel order
+  type: http
+  seq: 73
+}
+
+post {
+  url: http://192.168.0.106:8000/order/cancelorder
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {"order_id": "f1a9daf1-a04e-4ec6-a9bc-6e1c4ad168b3",
+   "reasonforcancel": "other",
+  "otherreasonforcancel": "Found a better price elsewhere"}
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Toogle Listing
+  type: http
+  seq: 24
+}
+
+put {
+  url: http://{{BASE_URL_AND_PORT}}/products/toggle-listing
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0MTcwMjgwfQ.bpsvyaNrYBw50GLhKhNaeYvAMwYOKuQooKFHzq9AafU
+}
+
+body:json {
+  {"product_id":"392af879-a4b6-49bf-8115-f8bacf4b1635"}
+}

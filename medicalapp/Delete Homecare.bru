@@ -1,0 +1,15 @@
+meta {
+  name: Delete Homecare
+  type: http
+  seq: 77
+}
+
+post {
+  url: http://localhost:5000/management/deletehomecare
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  homeuid: 0e642f40-30b0-4b8b-a2e2-e259abe4c642
+}

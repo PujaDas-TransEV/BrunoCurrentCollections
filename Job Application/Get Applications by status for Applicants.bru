@@ -1,0 +1,20 @@
+meta {
+  name: Get Applications by status for Applicants
+  type: http
+  seq: 30
+}
+
+get {
+  url: http://localhost:7000/application/status-for-applicant?limit=1-10&status=Pending
+  body: none
+  auth: none
+}
+
+params:query {
+  limit: 1-10
+  status: Pending
+}
+
+headers {
+  Authorization: Bearer 6756446d2ae0c3905364c9406a31f20c:80fa11917112a334ef69fadb2f06c06ab2457b08281df6018c814bd1854a66abba296ac31ec82311a23e990fdfd52ef9dd203f1e81672accf7144daefe5b1870bc2f5541427b56f3e5825a34f9d60779dd0af2b8dff8347208acf8fbe7a99159ebbc2d4931dd499b1ce000b1fc463c5dab8f1fccb7a67ef734a2cc3714debd55e365bac86fbf5ec4572d39124be350dde08894d573f5b9bcf13112430e4ab27e148eb1ab6c44d46557b255c5c06264284eabf9d60d92327ce2bcce7af57a4658
+}

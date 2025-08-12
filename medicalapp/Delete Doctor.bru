@@ -1,0 +1,15 @@
+meta {
+  name: Delete Doctor
+  type: http
+  seq: 22
+}
+
+post {
+  url: http://localhost:5000/doctorsops/deletedoctor
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorid: 62f7eeae-2c4c-43db-913c-ecf7bbdd2000
+}

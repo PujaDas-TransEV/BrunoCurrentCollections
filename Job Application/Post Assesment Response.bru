@@ -1,0 +1,31 @@
+meta {
+  name: Post Assesment Response
+  type: http
+  seq: 43
+}
+
+post {
+  url: http://localhost:7000/application/submit-assessment-response
+  body: multipartForm
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 00cfabca1a02848d4a2a4f029a7c83ea:f6632605805b51bdbac2c07d8d5e9a80705b1f5fb2b9063a2833710710749533dd1edc3c25fcf8eaf98b3406ef87043631ef677841b93d638f7a02cfbd5ff9ec21aa274203dd266f2774f48dfc4110ade6fb6cce68a6f14947bb2fb655112ce4726ec424c7745402bd79cd4b35bd5f0f33f4aa00d46fbd22cb1d548965f43339afcdd11a0916b7b158a17acd9735bfd72a348b7e1a554f371428f4cc8025c81a0838fbe11c9abf84fdd0fd3aca9be7f0b2831562d38f0c4090d318b88355c9af
+}
+
+body:json {
+  
+    {
+    "applicationId":"511be4f0-8d5d-4ab3-a9f4-7b624f98e717",
+    "answer":"",
+      
+  }
+  
+}
+
+body:multipart-form {
+  assessmentId: 5a5ebb6c-f3b3-44f2-be68-592bd14909ae
+  files: @file(C:\Users\trans\Downloads\background.jpg)
+  answers: yes
+}

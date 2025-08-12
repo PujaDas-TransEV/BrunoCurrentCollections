@@ -1,0 +1,25 @@
+meta {
+  name: Update Equipment
+  type: http
+  seq: 62
+}
+
+post {
+  url: http://localhost:5000/ops/updatedata
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  equipmentid: 7b1c7c7b-d083-4b99-8d5a-dbb9e176085e
+  equipmentname: Seizure
+  equipmentdetails: Generalized Seizures
+  vendorname: Rakib
+  vendordetails: xyz entertainment
+  equipmentvendorassoid: fhj158962ghkkh7466dcghj365
+  purchasedat: 17.1.2025
+  quantity: 8
+  equipmentprice: 5000
+  totalgst: 6
+  tottaltax: 740
+}

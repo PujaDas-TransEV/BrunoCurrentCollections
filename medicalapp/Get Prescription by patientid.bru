@@ -1,0 +1,15 @@
+meta {
+  name: Get Prescription by patientid
+  type: http
+  seq: 39
+}
+
+post {
+  url: http://localhost:5000/doctors/getprescribebypatientid
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  patientid: 0332cc48-b228-439b-8cc5-548d2b1d00a7
+}

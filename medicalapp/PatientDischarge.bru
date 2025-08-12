@@ -1,0 +1,21 @@
+meta {
+  name: PatientDischarge
+  type: http
+  seq: 110
+}
+
+post {
+  url: http://localhost:5000/discharge/patientdischarge
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientemailid: transmogrify08@outlook.com
+  doctoremailid: transmogrify08+1@Lifecare.com
+  deaseasename: fever
+  deaseasestype: normal
+  patienthealth_status: stable
+  patientdischarge_date: 03.07.2025
+  patientdischarge_time: 09.29
+}

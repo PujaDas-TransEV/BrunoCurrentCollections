@@ -1,0 +1,15 @@
+meta {
+  name: Getfacility by id
+  type: http
+  seq: 45
+}
+
+post {
+  url: http:localhost:5000/facilityops/getfacilitydetailsbyid
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  facilityid: ae1a901b-d360-40a8-9758-b4c4fad4d736
+}

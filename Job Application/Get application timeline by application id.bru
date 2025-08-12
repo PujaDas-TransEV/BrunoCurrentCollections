@@ -1,0 +1,19 @@
+meta {
+  name: Get application timeline by application id
+  type: http
+  seq: 40
+}
+
+get {
+  url: http://localhost:7000/application/timeline/by-application?applicationId=92fa7ca9-b801-4187-90d5-f55f7efe85db
+  body: none
+  auth: none
+}
+
+params:query {
+  applicationId: 92fa7ca9-b801-4187-90d5-f55f7efe85db
+}
+
+headers {
+  Authorization: Bearer ccf11eb53f93264736fffa57acee975c:828bef2ec0971ff1700e2efc26130bc0b77d9d9ad26bc702f92614c2a4764d819d3ebc74651178ee6df2635f23a91f5c516e147b6c2e26e968a9865888235efdb60612c14c080375a9df463c638070b84f6f3079d7035b17b569df3d3c633e44249e875af1fe136bb7ca3aa4f1e6e437d68fef482d4475ab1dcd909302854e3aea35bf0b3fab9f2a285608c068d35d3816e96b1c1ba6b187d661cea48ed6dc87bd6575df2a8d7e9e30d97a2590076dbf4c91211ec551475bc1ca698305f01fdc
+}

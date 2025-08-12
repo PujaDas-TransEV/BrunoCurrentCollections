@@ -1,0 +1,22 @@
+meta {
+  name: Update a Job Profile
+  type: http
+  seq: 57
+}
+
+patch {
+  url: http://localhost:7000/job-profile
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 304936d4b30e55345bfcae4c66941b9f:1751b594d2b9d99c8db3df67e9c9060f7f555f2e95415a752f3d587333bc7a37cd88533de5b2ef62341b52d3eab5c4075a5c0f00383a306b920846c21d767924cbaf039893f08b9e5702d23077eb5c07829c7470a26b4e0401c3b9afb6ae8670afad623c99c72288282937cfabe21403b4dea1879a97f51a9460c2ce81340b5c4652eb858c7c0ac8e84962a0af999e0f7bd8f3865dcec1da29c1579cf7190a7aaa79b7602be83686c9ebc15387a95d03f1d6ad621ba0a1b98569c1521d015d7f
+}
+
+body:json {
+  {
+    "skills":{"ABCD":"EFGHH"}
+  }
+  
+}

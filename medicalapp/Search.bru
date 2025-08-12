@@ -1,0 +1,15 @@
+meta {
+  name: Search
+  type: http
+  seq: 127
+}
+
+post {
+  url: http://192.168.0.106:5000/search
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  search: Shelly
+}

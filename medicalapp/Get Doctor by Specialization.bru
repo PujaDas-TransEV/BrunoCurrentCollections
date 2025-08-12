@@ -1,0 +1,15 @@
+meta {
+  name: Get Doctor by Specialization
+  type: http
+  seq: 17
+}
+
+post {
+  url: http://localhost:5000/doctors/getdoctorbyspc
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorspecialization: pediatrics
+}

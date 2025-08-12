@@ -1,0 +1,22 @@
+meta {
+  name: Emergency Admit
+  type: http
+  seq: 116
+}
+
+post {
+  url: http://localhost:5000/emservice
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientname: swapnaa Sen
+  patientemail: transmogrify08+21@outlook.com
+  patientphone: 7456985631
+  patientgurdianphone: 4563258964
+  priority: Medium
+  assigned_doctor: Alice Dey
+  patientstatus: admit
+  admissiontime: 10.07.2025 10pm
+}

@@ -1,0 +1,21 @@
+meta {
+  name: Edit a Custom Assesment
+  type: http
+  seq: 36
+}
+
+patch {
+  url: http://localhost:7000/application/assessments/edit
+  body: multipartForm
+  auth: none
+}
+
+headers {
+  Authorization: Bearer a3f0e12c09834dae55a296457654cd1b:c754394f75b1d1b1fa7d422093a2a179f171fff2a74de0d355af059e5b9eddb8bc2dd665e8781eb3913a4d8d125bc79b8381c18e7243eef29d807d81591f22e9dce9a7d627a3b8e79efeb5cfec7ec2fea6bb86af1e73f690215c7be267b1b53c8a453e9608e3ba95add4498cdd659f9c90ea9b1cadb968aabab18d9712794e87ed55a50146080a5ff5c5ee3346acab5549403d82ecbc90bd5fc36c30bbc77e0c97cfecff0412f667c3aaa1e3202ea7bc48ce78e5796c7003a465d61f6829f4d8
+}
+
+body:multipart-form {
+  assessmentId: 2c6acad7-8769-4df2-912f-51bc0de4d16f
+  instructions: solve it by 10 pm please
+  attachments: @file(C:\Users\trans\Downloads\back.jpg)
+}

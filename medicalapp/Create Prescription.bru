@@ -1,0 +1,19 @@
+meta {
+  name: Create Prescription
+  type: http
+  seq: 36
+}
+
+post {
+  url: http://localhost:5000/createprescription
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  hospitalname: Lifecare
+  doctorid: de9a6623-5de8-43a2-98ed-51f27c76aa40
+  patientid: a5ee3c57-eb7a-49a1-bce2-ee0f9f9e9a3d
+  dateandtime: Tuesday, January 07, 2025, 3 PM IST
+  diagonistics: Blood pressure 170
+}

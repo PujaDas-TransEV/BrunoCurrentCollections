@@ -1,0 +1,18 @@
+meta {
+  name: Doctor Leave
+  type: http
+  seq: 19
+}
+
+post {
+  url: http://localhost:5000/doctors/create/leave
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorid: de9a6623-5de8-43a2-98ed-51f27c76aa40
+  leavefrom: 25/1/2025
+  leaveto: 30/1/2025
+  reason: travelling
+}

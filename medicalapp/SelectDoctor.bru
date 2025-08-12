@@ -1,0 +1,15 @@
+meta {
+  name: SelectDoctor
+  type: http
+  seq: 30
+}
+
+post {
+  url: http://localhost:5000/selectivedoctordata
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorspecialization: cardiology
+}

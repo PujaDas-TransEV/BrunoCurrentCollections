@@ -1,0 +1,19 @@
+meta {
+  name: cancel interview
+  type: http
+  seq: 44
+}
+
+delete {
+  url: http://localhost:7000/application/interviews/cancel?applicationId=511be4f0-8d5d-4ab3-a9f4-7b624f98e717
+  body: none
+  auth: none
+}
+
+params:query {
+  applicationId: 511be4f0-8d5d-4ab3-a9f4-7b624f98e717
+}
+
+headers {
+  Authorization: Bearer ab43f96f6bb52ec86e2e07b07bf0a7aa:2980d93ce37fd2a8b5609b51c0463178748098fe9bdef0030c8444f1a49076e271e0a35b1df15909509aafff5db4ebc10c9bf256468e68f05c7e36f1e9bf111306a8bdaf5a7e3c3c42f7cc7d69cbdb221e1233df93128e2617c49435cd8623135ff31d41ac90fb34e155d4d030db4bcdd4eab001b7df07ca8d9e535a81a00a07522a4bd26d5f3ba669274d6b422566e49976ec2472858d80997cfb31b4faf8bf53e28277430732ec1420b7bd8952f24cf87c463d6fc07955826643c6fa6c943f
+}

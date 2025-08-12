@@ -1,0 +1,15 @@
+meta {
+  name: Delete Support
+  type: http
+  seq: 72
+}
+
+post {
+  url: http://localhost:5000/ops/deletesupport
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  supportid: e41d166f-a264-4755-af54-95e109837146
+}

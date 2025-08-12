@@ -1,0 +1,19 @@
+meta {
+  name: Fetch all Reply
+  type: http
+  seq: 7
+}
+
+post {
+  url: http://localhost:7000/posts/fetchallreplybyparentid
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 40e58485f285666b13d79aa39e7073dd:71d5635853b9213f0bce589ad04a872a5232534fdc5105df6143f08a3ed5f114cd77017c296904ecee4d9f3600af6fa87c4711e5333466ee9f79631b386df82bba86e2c84b2090c40a9d2d2c66e2ce246208cc323a4561faaf0b80e6e8867ea9e5950619e9e29c88fec693b22ea6cf40369f88ebdcc60e16a601930ecb8e35d58031f2e9693ed7e7af06b02e85af2ad03b3a2d6ab669e4d137312c94ed19a944eb4f62e1654f611206b6939d5427815254dde3332291fc7ab22db09c64cfe86b
+}
+
+body:json {
+  {"parentId":"3ee41ed5-58ca-4c94-93eb-336008188c59"}
+}

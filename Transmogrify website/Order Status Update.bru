@@ -1,0 +1,18 @@
+meta {
+  name: Order Status Update
+  type: http
+  seq: 60
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/order/statusupdate
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "orderid":"b025314a-f140-4022-8f87-bd110c14fca2",
+    "orderstatus":"Processing"
+  }
+}

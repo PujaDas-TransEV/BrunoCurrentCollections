@@ -1,0 +1,20 @@
+meta {
+  name: Create Ward Management
+  type: http
+  seq: 48
+}
+
+post {
+  url: http://localhost:5000/ops/wardmanagement
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  name: Cardiology
+  type: Medical
+  capacity: 35
+  location: kolkata
+  ward_email: cardiologyward@gmail.com
+  ward_phoneno: 741236574
+}

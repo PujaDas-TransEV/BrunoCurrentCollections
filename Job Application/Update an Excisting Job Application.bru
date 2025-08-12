@@ -1,0 +1,20 @@
+meta {
+  name: Update an Excisting Job Application
+  type: http
+  seq: 25
+}
+
+patch {
+  url: http://localhost:7000/application/update
+  body: multipartForm
+  auth: none
+}
+
+headers {
+  Authorization: Bearer ab4655a6cafcaa0d6f849b7f5749db81:6903726afd5ec5e33eef42fe4326c5bd839573c9a74669d2898b1c2958f44951de65669ac1d79f24787922c02e6248888e2c412ad137087861402a75e36be4671fa459e438c125186874d0dd1a22a874a92a6f84ab1fc5fa0c411435409998f9cbe98d773511ddd22cba765b2029eb1a6a062ff00c3f896ad6628fb00d786de202a710685f0e4bbb72177254f2744ff471f72ca3f747ffbb45783c72f1579347f98eb228ceb9eb18babf2a9bf9443a09e234f84d4251cad3ca1e6a172b7635c0
+}
+
+body:multipart-form {
+  applicationId: 05f0f370-91cd-4419-b89d-6855afb9ecea
+  attachments: @file(C:\Users\trans\Downloads\DRESS CODE_PDF.pdf)
+}

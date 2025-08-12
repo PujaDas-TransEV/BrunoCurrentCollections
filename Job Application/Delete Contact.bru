@@ -1,0 +1,17 @@
+meta {
+  name: Delete Contact
+  type: http
+  seq: 49
+}
+
+delete {
+  url: http://localhost:7000/contact/contactdelete
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "contactid":"689a3544-dd10-48b8-9246-91eed4e7a621"
+  }
+}

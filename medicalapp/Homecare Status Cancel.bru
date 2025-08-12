@@ -1,0 +1,16 @@
+meta {
+  name: Homecare Status Cancel
+  type: http
+  seq: 78
+}
+
+post {
+  url: http://localhost:5000/management/homecare/cancelstatus
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  uid: 65fa2659-3aae-4491-920f-8935d2961ce0
+  status: cancel
+}

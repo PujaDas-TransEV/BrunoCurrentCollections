@@ -1,0 +1,15 @@
+meta {
+  name: Lab delete
+  type: http
+  seq: 85
+}
+
+post {
+  url: http://localhost:5000/ops/deletelabs
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  labreportid: a4849dd8-16f8-4c0f-a11c-7847e5bf5241
+}

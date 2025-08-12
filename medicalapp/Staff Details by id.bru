@@ -1,0 +1,15 @@
+meta {
+  name: Staff Details by id
+  type: http
+  seq: 67
+}
+
+post {
+  url: http://localhost:5000/ops/getstaffdetailsbyid
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  staffid: f6f078a4-c027-40db-8f48-aaf532d4ae5e
+}

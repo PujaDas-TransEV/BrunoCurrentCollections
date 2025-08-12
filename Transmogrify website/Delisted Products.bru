@@ -1,0 +1,15 @@
+meta {
+  name: Delisted Products
+  type: http
+  seq: 27
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/products/admin/get-delisted/1-8
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0MTgzNDc5fQ.cYUnLeSFlPiGM2-Jj5jQjD6FwNKuyZRLqPfNV8xRlKg
+}

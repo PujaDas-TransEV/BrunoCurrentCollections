@@ -1,0 +1,31 @@
+meta {
+  name: Address update
+  type: http
+  seq: 70
+}
+
+patch {
+  url: http://{{BASE_URL_AND_PORT}}/users/address/Home
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNGZkNzI3MTktZTBkZi00MTBjLTkwZTctYmRhZDFhMDQxZjA2IiwiZXhwIjoxNzQ2Njc5NDA2fQ.HNCxJGzEkawXijo1XhOPSxsMLzC0Y2ebGutfIMGuIQo
+}
+
+body:json {
+  {
+    "house_building": "SN sarani",
+    "locality_street": "West Street (Updated)",
+    "landmark": "Near City Park",
+    "city": "Metropolis",
+    "po_ps": "Metropolis PO",
+    "district": "Metropolis District",
+    "state": "California",
+    "pin": "90001",
+    "country": "USA",
+    "is_default": true
+  }
+  
+}

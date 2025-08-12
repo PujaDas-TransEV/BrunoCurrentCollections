@@ -1,0 +1,17 @@
+meta {
+  name: Id wise faq get
+  type: http
+  seq: 52
+}
+
+post {
+  url: http://localhost:7000/faqs/faqbyid
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "faqid":"816c671a-067d-4e0a-b723-f8efa5826a83"
+  }
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Admin Signup
+  type: http
+  seq: 4
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/admin/signup
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name":"Rima Das",
+    "email":"transmogrify08+3@outlook.com",
+    "password":"test"
+  }
+}

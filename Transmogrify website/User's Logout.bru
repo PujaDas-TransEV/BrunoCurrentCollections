@@ -1,0 +1,15 @@
+meta {
+  name: User's Logout
+  type: http
+  seq: 13
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/users/logout
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZDZlNGVmZjctMGFlOS00ZGViLTgyMjAtY2QwNGJlNzRmMDEzIiwiZXhwIjoxNzQzODQ2MzQwfQ.g7tw-4hO3kmIyeYRB-LcC85e9bCCACxp0C2Es1rvJkI
+}

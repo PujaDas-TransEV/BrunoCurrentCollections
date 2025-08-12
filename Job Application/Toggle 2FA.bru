@@ -1,0 +1,11 @@
+meta {
+  name: Toggle 2FA
+  type: http
+  seq: 1
+}
+
+patch {
+  url: http://{{BASE_URL_AND_PORT}}/users/2fa/toggle
+  body: none
+  auth: inherit
+}

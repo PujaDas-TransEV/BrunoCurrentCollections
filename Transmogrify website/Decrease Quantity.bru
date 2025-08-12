@@ -1,0 +1,18 @@
+meta {
+  name: Decrease Quantity
+  type: http
+  seq: 31
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/cart/decreasemethods
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "quantity":2,
+    "productid":"abd311c0-9944-447a-919d-0bc950db1486"
+  }
+}

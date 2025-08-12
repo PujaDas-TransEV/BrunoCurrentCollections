@@ -1,0 +1,25 @@
+meta {
+  name: Admin Verify Email
+  type: http
+  seq: 63
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/admin/otp/verify/email
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ1MDM1NDk5fQ.RHb8v3OGGVYIa9WkYmZqNHT8InidXIikL459oBQUWHQ
+}
+
+body:json {
+  {
+    "email": "transmogrify08+100@outlook.com",
+    "purpose": "Mail Verification", // or whatever enum you're using
+  
+    "otp_code": "0ab56f" // this needs to match what was generated
+  }
+  
+}

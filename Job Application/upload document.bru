@@ -1,0 +1,20 @@
+meta {
+  name: upload document
+  type: http
+  seq: 95
+}
+
+post {
+  url: http://localhost:7000/application/document-verification/upload/25d247b4-0c8f-463a-84e5-874bad6c0f66
+  body: multipartForm
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 9f80cd1326e2893e11d9867f8b1c5841:9a9e56fb0c01974803e4645310058f2192bdfe53cc279614e94d961d5dab7d3d2d97285635430189d0e237511e586d9d403c99d1c15fece1bfa7d7e287479b3704be4a525ede5c63a5c21b5ee965202a3f14d3271b9f5b60ba12e3338839db8495c9afe6dcf8bb2e777d9b2bfac809339a594e229e9c8c4da63a2171033531bbf323f6de501434773861567dea90af90560e6a9d84ca374d8df960d1896b1daf9d40cb72746a7f3aa4a0053bcfb3e19faaf07386a336ae03c631d83481c2fed8
+}
+
+body:multipart-form {
+  type: Aadhar @contentType(text)
+  file: @file(C:\Users\trans\Downloads\Job_Profile.pdf)
+}

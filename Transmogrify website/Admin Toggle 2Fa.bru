@@ -1,0 +1,21 @@
+meta {
+  name: Admin Toggle 2Fa
+  type: http
+  seq: 64
+}
+
+patch {
+  url: http://{{BASE_URL_AND_PORT}}/admin/2fa/toggle
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ1MDM1NDk5fQ.RHb8v3OGGVYIa9WkYmZqNHT8InidXIikL459oBQUWHQ
+}
+
+body:json {
+  {
+    "entered_password": "test"
+  }
+}

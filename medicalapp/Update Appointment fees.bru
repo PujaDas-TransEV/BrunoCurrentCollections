@@ -1,0 +1,17 @@
+meta {
+  name: Update Appointment fees
+  type: http
+  seq: 128
+}
+
+post {
+  url: http://192.168.0.106:5000/doctors/updateappoinmentfees
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  appointmentfeesid: 0d3775a5-ac4e-4a2d-ae41-b2a1f054cfd2
+  appointmentfees: 6000
+  doctoremail: transmogrify08+3@Lifecare.com
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Get Address Default
+  type: http
+  seq: 42
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/users/address/Work
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZDZlNGVmZjctMGFlOS00ZGViLTgyMjAtY2QwNGJlNzRmMDEzIiwiZXhwIjoxNzQ0NDMwNjk3fQ.rV0sqAgaqXepnB_D1PFuZfgAVo0en78rls7qFOSIGx8
+}

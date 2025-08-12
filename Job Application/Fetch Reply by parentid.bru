@@ -1,0 +1,17 @@
+meta {
+  name: Fetch Reply by parentid
+  type: http
+  seq: 56
+}
+
+post {
+  url: http://localhost:7000/posts/fetchallreplybyparentid
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "parentId":"03fdf444-272e-42d8-a294-30bfc998e86f"
+  }
+}

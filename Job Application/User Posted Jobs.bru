@@ -1,0 +1,20 @@
+meta {
+  name: User Posted Jobs
+  type: http
+  seq: 22
+}
+
+get {
+  url: http://localhost:7000/jobposts/user-posted-jobs/?limit=1-12&companySwitch=false
+  body: none
+  auth: none
+}
+
+params:query {
+  limit: 1-12
+  companySwitch: false
+}
+
+headers {
+  Authorization: Bearer 01f4038639e0ec62c64d6783e8c9a6bc:bc87e0025fef716d96038309711ef9cab19c2518b8de990b61c68001b17c3fa8281d2b2ff2b00ba7da8ea0bfa13f90424e4864d005f597e6ffac632c208273b33f48671eb4a10bb76274f4a473d69ab401ff464b061dc8f8995a16fa005ece244e1c0acf16ab89b67b0c26dabed0d081b46930fbcdfd649f516dd306980adabbb3c0c4fe2dfc84055f60f3bf8b483bb75181c5d83971822d9fb39b538b037eb32292ed26e51ce6a867cb54275602f6b76d9180651fe1cc3928f922b448be57f4
+}

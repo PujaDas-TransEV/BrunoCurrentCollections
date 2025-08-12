@@ -1,0 +1,15 @@
+meta {
+  name: Get bill by billid
+  type: http
+  seq: 89
+}
+
+post {
+  url: http://localhost:5000/billing/getbillbybillid
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {"billid":"8880e252-9065-4617-b63b-63e76f275eb7"}
+}

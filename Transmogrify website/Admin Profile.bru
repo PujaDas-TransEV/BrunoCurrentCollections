@@ -1,0 +1,15 @@
+meta {
+  name: Admin Profile
+  type: http
+  seq: 17
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/admin/profile
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0ODc4Mzk1fQ.bO38Hc5kh4JCYy1ekqGIEUx8RzHwBEnRZCXz0DTVLcU
+}

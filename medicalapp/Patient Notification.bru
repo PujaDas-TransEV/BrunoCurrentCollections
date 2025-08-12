@@ -1,0 +1,15 @@
+meta {
+  name: Patient Notification
+  type: http
+  seq: 130
+}
+
+post {
+  url: http://192.168.0.106:5000/notify/patientnotificationfetch
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientid: fc0d9462-c32b-4c05-8d23-ab8280dae7aa
+}

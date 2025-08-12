@@ -1,0 +1,15 @@
+meta {
+  name: User Profile
+  type: http
+  seq: 10
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/users/profile
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZDZlNGVmZjctMGFlOS00ZGViLTgyMjAtY2QwNGJlNzRmMDEzIiwiZXhwIjoxNzQ0NzgxMTEwfQ.It-kcjjoAdoPsLFO9BUCJ5NvqSkjGSDcmDycP5aoRpk
+}

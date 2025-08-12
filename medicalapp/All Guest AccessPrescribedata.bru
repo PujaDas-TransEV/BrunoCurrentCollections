@@ -1,0 +1,15 @@
+meta {
+  name: All Guest AccessPrescribedata
+  type: http
+  seq: 97
+}
+
+post {
+  url: http://localhost:5000/guestlogin/allguestaccessprescribedata
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientid: 77969ec8-fa80-409d-8cea-3e5eecde0a29
+}

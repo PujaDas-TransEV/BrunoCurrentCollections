@@ -1,0 +1,22 @@
+meta {
+  name: Get Application excel data
+  type: http
+  seq: 121
+}
+
+post {
+  url: https://backend.jobapp.transev.site/application/get-application-applicant-data
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer 11db27c29ad11868d332ca39941095ed:c677a257fc36bf23e7414665619ebe040254cc887336904779214253c3924c45c0e9020f2808f7ff2067316af21e11033f30cba88740370e1406cb7713ed1a3757f7de4d5376fed73681fa647213af210fd27a72403cdb6c5d917ae4d69a2ab611f2dfcbb820bdfae93d6d04bc0d141b2ac76cb5610c48379127fb733e532c4fa42eeaf5b18d3c3aad6b6a6b5dd636537f518355226284c5c4c7bb98ea8feec2fa20906c0dc2721cccc0a0b9bcddfa1e0ccbfda1a9c8078bd640d75a4d066f02
+}
+
+body:json {
+  {
+    "companyId":"edd9eddc-7a6b-49ad-ba87-cf7d06cda662",
+    "applicationIds":["bdecea55-4c10-4019-80e4-1dd29f9f81d1"]
+  }
+}

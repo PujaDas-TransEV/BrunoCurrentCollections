@@ -1,0 +1,20 @@
+meta {
+  name: Get Applications by status for company
+  type: http
+  seq: 31
+}
+
+get {
+  url: http://0000:7000/application/status-for-company/dd461b41-ed30-4f07-8aad-5917a4d1b15c?limit=1-10&status=Accepted
+  body: none
+  auth: none
+}
+
+params:query {
+  limit: 1-10
+  status: Accepted
+}
+
+headers {
+  Authorization: Bearer db5826b269929db1e5ff1c3d8e9b1327:ed7d69d330ce4074213eb743996a4ebfc4ba6d97c4c88263f284200b5c7b2c31ba5fa23dca5ccc11795c54af572827aaae8e273a53048e32e74a068068407a64081a4ec6494cda7e464d2fdc5c1f67c03e829466352a5a403bfcfd43fb2aacd4d4cfa23b195a8f510523207f1e18e3ea0774326b1be2d30b77fcf0bb81bcf1636b1eaf9de05161ddc1beb3e2c2730841c7ee627675feaa05f45f542d7bb0415b31334b3aabd9b802aedc8f9849c213c5c106e9027007a23866b0bba89e152a93
+}

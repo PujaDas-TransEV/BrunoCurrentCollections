@@ -1,0 +1,16 @@
+meta {
+  name: Doctor Login
+  type: http
+  seq: 15
+}
+
+post {
+  url: http://localhost:5000/doctors/login
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  email: deyshelly@gmail.com
+  password: testtest
+}

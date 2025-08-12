@@ -1,0 +1,15 @@
+meta {
+  name: Get Details by Patientemailid
+  type: http
+  seq: 112
+}
+
+post {
+  url: http://localhost:5000/discharge/getdisdetailsp
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientemailid: transmogrify08@outlook.com
+}

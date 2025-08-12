@@ -1,0 +1,17 @@
+meta {
+  name: Labbook Update
+  type: http
+  seq: 122
+}
+
+post {
+  url: http://192.168.0.106:5000/labbookupdate
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  labbookid: cbb92257-a90e-4d5f-85fa-1854fa8745b2
+  tempbookingstatus: Accepted
+  email: transmogrify09@outlook.com
+}

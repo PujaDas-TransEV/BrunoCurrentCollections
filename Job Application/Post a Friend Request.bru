@@ -1,0 +1,19 @@
+meta {
+  name: Post a Friend Request
+  type: http
+  seq: 88
+}
+
+post {
+  url: http://localhost:7000/networking/send-friend-request
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 977f1751db8ca3f626a77361994f259d:f59ab1185ea4a33cf319f2a7427bf99452315617748445b28123e7b72c446cb36baa523bbae1b10b9e59b99e470830f5027ea399dcecef8b3132c2127d0d8cb77bdd94f08cc40290ae9838ade23f89245b958d244fadfee8350f6bd65bd73eec7c67837f93a7276ba90a8ea3dcdcce1c3e0d4e0b47cfdb061d46d13f04a1ebb85fd13626ea3d7301a95025387fa0f648a11f277b15268baf05e4bbe789ad58866bcfc232692bff2b85d9eb90503689566ef9bbcde72504117237fb60a1cce519
+}
+
+body:json {
+  {"receiverId":"e10c4ba9-eb3f-45fc-acda-7d5a240b0eca"}
+}

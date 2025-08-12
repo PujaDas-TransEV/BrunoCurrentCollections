@@ -1,0 +1,15 @@
+meta {
+  name: Delete Survey Data
+  type: http
+  seq: 102
+}
+
+post {
+  url: http://localhost:5000/ops/deletemedicalsurvey
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  uid: 
+}

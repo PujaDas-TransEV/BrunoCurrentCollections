@@ -1,0 +1,20 @@
+meta {
+  name: Place Order
+  type: http
+  seq: 32
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/order/addorder
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+  "user_id":"d6e4eff7-0ae9-4deb-8220-cd04be74f013",
+  "paymentoption":"UPI",
+  "orderstatus":"null",
+  "deliveryaddress":"kolkata"  
+  }
+}

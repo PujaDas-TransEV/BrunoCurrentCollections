@@ -1,0 +1,18 @@
+meta {
+  name: Notification create
+  type: http
+  seq: 103
+}
+
+post {
+  url: http://localhost:5000/notify/create
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  notificationtitle: Tommorow holiday
+  notificationdescription: For special reason tommorow is holiday
+  notificationtype: Holiday
+  notificationadminid: 19b98ea4-9b28-4545-8e69-d7a21e4b39f9
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Delete Notification
+  type: http
+  seq: 107
+}
+
+post {
+  url: http://localhost:5000/notify/delete
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  notificationuid: 05f826b4-7db2-4639-8ef8-01cb7a5106e0
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Discharge Patient Delete
+  type: http
+  seq: 113
+}
+
+post {
+  url: http://localhost:5000/discharge/deletepadops
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientemailid: transmogrify08@outlook.com
+}

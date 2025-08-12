@@ -1,0 +1,22 @@
+meta {
+  name: Contact us
+  type: http
+  seq: 68
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/contact/contactus
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "firstname": "John",
+    "lastname": "Doe",
+    "telephone": "+1234567890",
+    "email": "transmogrify08@outlook.com",
+    "message": "I have a question about the charging station at Volt City."
+  }
+  
+}

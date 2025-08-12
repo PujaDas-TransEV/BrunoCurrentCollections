@@ -1,0 +1,16 @@
+meta {
+  name: Jobs Search
+  type: http
+  seq: 75
+}
+
+post {
+  url: http://localhost:7000/search/jobs-search
+  body: json
+  auth: none
+}
+
+body:json {
+   { "query": "Software Engineer"
+   }
+}

@@ -1,0 +1,30 @@
+meta {
+  name: Create Doctor Timetable
+  type: http
+  seq: 114
+}
+
+post {
+  url: http://localhost:5000/doctors/createdoctortimetable
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "doctorid": "72478478-a346-4164-993e-3c2331352b47",
+    "date": "2025-09-07",
+    "schedule": [
+      {
+        "start_time": "09:00",
+        "end_time": "11:00"
+      },
+      {
+        "start_time": "14:00",
+        "end_time": "16:00"
+      }
+    ]
+  
+  }
+  
+}

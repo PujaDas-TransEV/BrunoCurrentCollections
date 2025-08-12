@@ -1,0 +1,15 @@
+meta {
+  name: Admin Delete Account
+  type: http
+  seq: 28
+}
+
+post {
+  url: http://localhost:5000/adminops/deleteadminprofile
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  adminid: 49c54aaf-a737-49fa-97a4-37ad905da57a
+}

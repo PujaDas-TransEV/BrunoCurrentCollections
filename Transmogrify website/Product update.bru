@@ -1,0 +1,52 @@
+meta {
+  name: Product update
+  type: http
+  seq: 21
+}
+
+put {
+  url: http://{{BASE_URL_AND_PORT}}/products/update
+  body: multipartForm
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0MjU3MjQ4fQ.HoANglbRqJo0LX7H-253545O2nzCSR8gHvv3aXkN8Io
+}
+
+body:multipart-form {
+  product_data: '''
+    {
+      "id": "d78aadb1-24d3-4128-8638-08e8eae646c3",
+      "name": "Product Name",
+      "model": "Product Model",
+      "price": 100.0,
+      "quantity": 10,
+      "details": {
+        "voltage": "230V",
+        "phase": "Single",
+        "current": "16A",
+        "frequency": "50Hz",
+        "rated_power": "250W",
+        "fast_charger": "yes",
+        "protection": "Overload",
+        "communication": "Modbus",
+        "maximum_operating_temperature": 100,
+        "minimum_operating_temperature": 20,
+        "cooling": "Air cooled",
+        "ingress_protection": "IP65",
+        "length": 0.5,
+        "breadth": 0.3,
+        "height": 0.2,
+        "weight_in_kgs": 2.0,
+        "noise_level": "55dB",
+        "efficiency_in_percentage": 95.5,
+        "additional_details": "This is a high-efficiency product for industrial use."
+      },
+      "removed_images": [
+        "Screenshot (22).png"
+      ]
+    }
+  '''
+  files: @file(C:\Users\trans\OneDrive\Pictures\Screenshots\Screenshot 2024-03-12 125521.png)
+}

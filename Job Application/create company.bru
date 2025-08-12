@@ -1,0 +1,25 @@
+meta {
+  name: create company
+  type: http
+  seq: 18
+}
+
+post {
+  url: http://localhost:7000/companies/create
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer cad74d990bea73946e134cfc5a57e4e1:d531cf5e5616eccc07d230d3744721526cfef3915a16e03995509dce744a1e19cbe9d0f33ce5bde20757246d516bf7af3700e9120341fcd2c3b041a25d58bcfd72e19face98ee3168a262ef81b0f0bc496916eb23e675b5f57e0674d2afd368d62e7b32f7dd64ce55704bc5de924161d49612145991d42411ce65232730955fdefbe1ac580be57a77a9a8fd2542ad4e85f8184e230a95354435a3d658582a5bb5c5501b0fe06be98b41945509a6258060bebe4a0171d2c526bfffdd945f38455
+}
+
+body:json {
+  {
+    "name": "TechCorpx",
+    "description": "A leading software solutions provider specializing in AI and cloud services.",
+    "websiteLink": "https://www.techcorp.com",
+    "about": "Founded in 2000, TechCorp has won numerous awards for innovation.",
+    "tags":["technology"]
+  }
+}

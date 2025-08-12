@@ -1,0 +1,29 @@
+meta {
+  name: Reply to comment
+  type: http
+  seq: 55
+}
+
+post {
+  url: http://localhost:7000/posts/replytocomment
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer dd9e8e00296ef143fd3a08aa5628110a:bfdd0852a47189c57def74255556788baf2d5a77ce3eb69c10c33d7b1d9cb54a17408e1f274a7d96d7fc0847b7a9cf30956134896bccdd91665cdda5574ee5ca84a38ed21333136698c4756d459a55ed45776637cf99998b3bbae5499fee3ceb6d529ee8c3400fd7d4207c11e19312046728fb25c9117329e3eb1c3d9c839ff41792be8f2abe262d5906bb8bb8aad2d5aab931c37135da1e9deaf644bd4d8852c964feed9b957c3cd20b69b14bc00567dc6d3b35ba1f00a6cd3a3c15bf0f5c3a
+}
+
+body:json {
+  {
+    "postId":"6e0b578b-c98d-4cf2-872f-9578075a0b2a",
+    "content":"hey, fine",
+    "parentId":"03fdf444-272e-42d8-a294-30bfc998e86f"
+  }
+}
+
+body:multipart-form {
+  postId: b084e268-7185-4c8c-a542-938f779afc3f
+  content: hello
+  parentId: 1df9c6a5-4a0a-4615-a187-f44a7556796a
+}

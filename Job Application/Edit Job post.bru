@@ -1,0 +1,47 @@
+meta {
+  name: Edit Job post
+  type: http
+  seq: 19
+}
+
+patch {
+  url: http://localhost:7000/jobposts/28f26150-1f8a-44ae-bd89-d6cf8bca6dfd
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 661f9254e6772b45abf8799056fe3169:c3578e56a6d4eddd4113731ddab014398558cf86def93385618094e4fb7e35bd69843e8a6a10ea6ab30a6d14844a6dabf1baa95b7e118429eacac36e1c44c570234036799b6bc77af25ce1b20721a13eaec4b980cd4e3b55fda5fe0bf5f0842e3dec6193a13f6046dfc80f415478deeab73ae14dc3d75ff624d48f8e9b340bfba14c49c6468abd2c25bee078e42eb36b2ed8b8f319edecb0640bffa120b599d127bf70253247fab0e2c09e1d690259d8f33771185a4a54f53687df9037b8db6e
+}
+
+body:json {
+  {
+    "title": "Dot net  Engineer",
+    "summary": "A brief summary of the job.",
+    "description": "Updated job description goes here.",
+    "locations": [
+      "Remote",
+      "San Francisco"
+    ],
+    "address": {
+      "street": "456 Elm St",
+      "city": "San Francisco",
+      "zip": "94103"
+    },
+    "skills": [
+      "Python",
+      "Django",
+      "React"
+    ],
+    "requirements": [
+      "10 years of experience",
+      "Expertise in distributed systems"
+    ],
+    "min_experience": 3,
+    "max_experience": 7,
+    "min_salary": 600000,
+    "max_salary": 1500000,
+    "companyId": "dd461b41-ed30-4f07-8aad-5917a4d1b15c",
+    "tags":["technologyit"]
+  }
+}

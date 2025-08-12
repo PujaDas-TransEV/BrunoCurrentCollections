@@ -1,0 +1,19 @@
+meta {
+  name: Super Admin Signup
+  type: http
+  seq: 8
+}
+
+post {
+  url: http://localhost:5000/superadmin/signup
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  name: Suranjana Das
+  email: transmogrify08+22@outlook.com
+  password: testtest
+  confirm_password: testtest
+  otp: 534283
+}

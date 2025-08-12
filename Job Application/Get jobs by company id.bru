@@ -1,0 +1,25 @@
+meta {
+  name: Get jobs by company id
+  type: http
+  seq: 21
+}
+
+post {
+  url: http://0.0.0.0:7000/jobposts/company/dd461b41-ed30-4f07-8aad-5917a4d1b15c
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "limit":"1-10"
+  }
+}
+
+body:form-urlencoded {
+  companyId: company/f425417c-4da8-4ed5-b17b-89267a7a7f6f
+}
+
+body:multipart-form {
+  : 
+}

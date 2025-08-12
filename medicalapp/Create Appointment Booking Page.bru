@@ -1,0 +1,18 @@
+meta {
+  name: Create Appointment Booking Page
+  type: http
+  seq: 29
+}
+
+post {
+  url: http://localhost:5000/createappoinment
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorid: 9701b499-cc52-442b-a1eb-0e57a95bca2b
+  patinetid: a7d71f9c-a7a1-4fe0-86e2-b1c57e9a6cea
+  appoinmenttime: 2025-08-07 14:00
+  appointmentdetails: Heart Issue
+}

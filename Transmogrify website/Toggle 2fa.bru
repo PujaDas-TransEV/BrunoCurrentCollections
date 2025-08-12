@@ -1,0 +1,21 @@
+meta {
+  name: Toggle 2fa
+  type: http
+  seq: 45
+}
+
+patch {
+  url: http://{{BASE_URL_AND_PORT}}/users/2fa/toggle
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYTM2MjAwNDEtYWM3Mi00NjMxLTg3YzEtZjMxNjYyYjFhYTA1IiwiZXhwIjoxNzQ0NjkwMjg4fQ.PkrZWoAdhYKVBFC1tM7gGbH5ay8OGslccpb_P1XYF64
+}
+
+body:json {
+  {
+    "entered_password": "test"
+  }
+}

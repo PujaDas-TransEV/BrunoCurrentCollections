@@ -1,0 +1,28 @@
+meta {
+  name: User Preferences  post method
+  type: http
+  seq: 61
+}
+
+post {
+  url: http://localhost:7000/user-preferences
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 2a6895fa7e93734832757bae60086852:3a8c76a9bd0a30e81eef834018eda4653fade375667c6feff5f7ac6c20f64a052d14b48ebb7474c6c10920a20eefcccd8ce203a08ed923d28422aabb0749678caa1d7fcdfece01cbde8817ce1e5d53b76ee3ffaf7f9f29c8f67c573713c0f2e02db6e084774fb615d785d66721b0868f8e7b3174294084375d0a4aabf93157115a004a38278db3b408e92fc7cc3e4b2ec49cc6c958bb7c36d4ef65589192b4c2925290ea7ef9b5504b2e4e4eb97a2cd49906207ceea9d9ad4aae052e7ba72767
+}
+
+body:json {
+  {
+    "preferredSkills": ["Java"],
+    "preferredIndustries": ["it","technology"],
+    "preferredJobRoles": ["Software Engineer"],
+    "customPreferences": [
+      "enabled"
+      
+    ]
+  }
+  
+}

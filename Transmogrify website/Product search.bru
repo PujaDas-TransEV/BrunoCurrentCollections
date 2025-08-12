@@ -1,0 +1,19 @@
+meta {
+  name: Product search
+  type: http
+  seq: 25
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/products/search
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "query": "Product",
+    "limit": "1-100"
+  }
+  
+}

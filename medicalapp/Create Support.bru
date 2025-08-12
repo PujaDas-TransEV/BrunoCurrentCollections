@@ -1,0 +1,19 @@
+meta {
+  name: Create Support
+  type: http
+  seq: 69
+}
+
+post {
+  url: http://localhost:5000/ops/supportops
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  name: Puja
+  email: transmogrify08+50@outlook.com
+  phone: 123456789
+  issuetype: Health Issue
+  message: I have severe health problem
+}

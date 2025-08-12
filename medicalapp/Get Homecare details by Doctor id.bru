@@ -1,0 +1,15 @@
+meta {
+  name: Get Homecare details by Doctor id
+  type: http
+  seq: 79
+}
+
+post {
+  url: http://localhost:5000/management/homecare/gethomecarebydocid
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  doctorid: 40fabacb-ac9a-4abe-b740-c8d7ba216057
+}

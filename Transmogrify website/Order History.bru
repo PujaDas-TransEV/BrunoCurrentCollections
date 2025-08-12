@@ -1,0 +1,15 @@
+meta {
+  name: Order History
+  type: http
+  seq: 33
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/order/orderhistory
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {"user_id":"d6e4eff7-0ae9-4deb-8220-cd04be74f013"}
+}

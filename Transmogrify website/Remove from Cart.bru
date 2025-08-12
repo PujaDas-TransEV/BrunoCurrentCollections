@@ -1,0 +1,24 @@
+meta {
+  name: Remove from Cart
+  type: http
+  seq: 50
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/cart/removefromcart
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZDZlNGVmZjctMGFlOS00ZGViLTgyMjAtY2QwNGJlNzRmMDEzIiwiZXhwIjoxNzQ0NzAxODMxfQ.9BZm_zmmISfo_ln8NRbAM_k_6jRv9C73CgKe0wKZb6o
+}
+
+body:json {
+  {
+    
+    "productid":"72cb72a1-acaf-4b42-82eb-ac6f6ba376e5",
+    "user_id":"d6e4eff7-0ae9-4deb-8220-cd04be74f013"
+   
+  }
+}

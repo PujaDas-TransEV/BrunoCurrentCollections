@@ -1,0 +1,27 @@
+meta {
+  name: Doctor Signup
+  type: http
+  seq: 14
+}
+
+post {
+  url: http://localhost:5000/doctor/signup
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  fullname: shelly de
+  gender: female
+  dob: 2.1.1993
+  specialization: cardiology
+  qualification: MBBS
+  yoe: 1
+  license_number: AB12345
+  email: deyshelly@gmail.com
+  phonenumber: 7412589632
+  password: testtest
+  confirm_password: testtest
+  profilepicture: @file(C:\Users\trans\Downloads\supadsignup.jpg)
+  otp: 554484
+}

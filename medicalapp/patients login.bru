@@ -1,0 +1,16 @@
+meta {
+  name: patients login
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:5000/patients/login
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  email: sdas@gmail.com
+  password: 12345678
+}

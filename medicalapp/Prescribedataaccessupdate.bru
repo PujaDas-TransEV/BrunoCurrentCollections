@@ -1,0 +1,17 @@
+meta {
+  name: Prescribedataaccessupdate
+  type: http
+  seq: 100
+}
+
+post {
+  url: http://localhost:5000/patientops/prescribeaccessupdate
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientid: 77969ec8-fa80-409d-8cea-3e5eecde0a29
+  prescribeid: FG69uE
+  guestaccess: yes
+}

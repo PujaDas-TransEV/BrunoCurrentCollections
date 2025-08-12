@@ -1,0 +1,23 @@
+meta {
+  name: Get all post by user
+  type: http
+  seq: 114
+}
+
+get {
+  url: http://localhost:7000/posts/user
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 2396a3d7577eea7d0b2f21203136067e:fecf6e2d9d19af01a879e150004c8550bc8f092342bdd3fd19148403b47c64c83637d6434537e058150f776ef24111a378fbbf01d44f63c455725c1b51f0e627f2bb1a72d8b72afee907c423d9204ca03418fbc5b809396617c6bae3f05cf32813ce52df8944284a123df673cf4cbc08e1f7aa6e33884deaaeb350cbc592779f1e7ae313c54e08f40501d3443b413c852f9d785685df86069977f067ab52c340310f74573dd649274170defc87719fbb4e574d89d37b5755099056d58c5506f5
+}
+
+body:json {
+  {
+    "visibility": "Everyone",
+    "allowReposts": true,
+    "allowSharing": true
+  }
+}

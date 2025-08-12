@@ -1,0 +1,19 @@
+meta {
+  name: Admin Logout
+  type: http
+  seq: 57
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/admin/logout
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiODJhYWZkNTctZjAyYS00NzE3LWI0YTctZTBiYWU4MTI5Y2RiIiwiZXhwIjoxNzQ1MDQ0NzM0fQ.Lf4pHRdHYbLr-o3Aa5bS226JKT8f77Hwy8pzQR0D7pQ
+}
+
+body:json {
+  {}
+}

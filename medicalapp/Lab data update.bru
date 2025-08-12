@@ -1,0 +1,21 @@
+meta {
+  name: Lab data update
+  type: http
+  seq: 82
+}
+
+post {
+  url: http://localhost:5000/ops/labupdate
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  labid: bb5d53ec-46b7-44c5-adec-dbcc81dc4541
+  patientid: ac5c4afb-13d5-4d2e-a2ee-2d5d18212521
+  labphyreportid: BWSDJK
+  patientsymptoms: high pressure
+  doctorreferal: Alivce Dey
+  typeoftest: blood test, pressure test
+  finalreport: Some issue
+}

@@ -1,0 +1,15 @@
+meta {
+  name: Patientid wise admission details
+  type: http
+  seq: 58
+}
+
+post {
+  url: http://localhost:5000/ops/patientadmitstatus
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  patientid: a5ee3c57-eb7a-49a1-bce2-ee0f9f9e9a3d
+}

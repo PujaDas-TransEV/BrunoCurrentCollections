@@ -1,0 +1,19 @@
+meta {
+  name: get Notifications
+  type: http
+  seq: 91
+}
+
+get {
+  url: http://localhost:7000/notifications?limit=1-20
+  body: none
+  auth: none
+}
+
+params:query {
+  limit: 1-20
+}
+
+headers {
+  Authorization: Bearer 3c5911d5a7f21fefdbc55e5b75e57a12:faa2fd70782928495efd6aba9082e38ac237afa3effeaf3fa7582ef6b7d31226f0b9efd88fd324ee00119a51707f17f59010e8e68453548b124388d4b05d99bcdc8476a27f809258639241c797d3c0b662c5431b65cad9981ee16809750133c718923f99736f19a5ce200b48436e4b9eec3a2c32181dd914a4038058f9728cad67fbf9e66f3ad5f0a34da2dff45cfea04ca32854f5b5a8a1b054aababb104f65eec68e430383f3b4bd7e257bcc4bd8cceae5d92ebb48caa8d1e1fb28d4353358
+}

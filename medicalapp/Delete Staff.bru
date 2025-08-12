@@ -1,0 +1,15 @@
+meta {
+  name: Delete Staff
+  type: http
+  seq: 68
+}
+
+post {
+  url: http://localhost:5000/ops/staffdelete
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  staffid: 00af4125-4030-4dfb-895b-ad7df072d7b6
+}

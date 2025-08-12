@@ -1,0 +1,15 @@
+meta {
+  name: Doctor wise appointment fees
+  type: http
+  seq: 125
+}
+
+post {
+  url: http://192.168.0.106:5000/getappointmentfees
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  doctoremail: transmogrify08+3@Lifecare.com
+}

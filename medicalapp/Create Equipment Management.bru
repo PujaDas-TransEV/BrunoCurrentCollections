@@ -1,0 +1,24 @@
+meta {
+  name: Create Equipment Management
+  type: http
+  seq: 59
+}
+
+post {
+  url: http://localhost:5000/ops/createequipment
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  equipmentname: cfdvf
+  equipmentdetails: Knife for surgery
+  vendorname: xyz
+  vendordetails: xyz company
+  equipmentvendorassoid: dfgh1236541fgjhjkkjg
+  purchasedat: 23rd jan
+  quantity: 12
+  equipmentprice: 1200
+  totalgst: 15
+  tottaltax: 600
+}

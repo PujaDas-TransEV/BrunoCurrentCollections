@@ -1,0 +1,22 @@
+meta {
+  name: Change Application Status
+  type: http
+  seq: 28
+}
+
+patch {
+  url: http://localhost:7000/application/change-status
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 85d9e7ae62d659b0cd601a4ea3fdae5d:5db5646a7892c0b32ecae7d5d65066a8f9ecd859ed9c9730ddaee75fb42ac7f6acb2a4d4ad2c9ddeac6bda3d3f69a3c61a0d349037d989138748b4d3dd9e6cc4c1b5fc88a792d548ebd2006a7eb969b370fcb613252d64094a01b15f98677e5abefc13925ad3790a8a5f6ec3fb103adad3b8cd4b1eaf772cc37fec7c62ba1e95daf6cbde72021a63c14552d181bd712b78d650f6f8c6ea6e21c6064aa6d25c2ded677da68b3598a834e36cdd459cacffc5856984dae7aba17f6ebc1acf453ef5
+}
+
+body:json {
+  {
+    "applicationId": "98bb072b-9f79-47f7-b3cf-833fa6e6bf72",
+    "newStatus": "OfferAccepted"
+  }
+}

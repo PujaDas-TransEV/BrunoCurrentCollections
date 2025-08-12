@@ -1,0 +1,31 @@
+meta {
+  name: Survey create
+  type: http
+  seq: 92
+}
+
+post {
+  url: http://localhost:5000/ops/surveycreate
+  body: multipartForm
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "ratingnumber": "5",
+    "feedbackmessage": "Excellent service and support!",
+    "associatedadminid": "admin123",
+    "feedbacktype": "positive"
+  }
+  
+}
+
+body:multipart-form {
+  name: puja
+  email: hello@gmail.com
+  ratingnumber: 5
+  feedbacktype: positive
+  feedbackmessage: cxdvfdgb
+}

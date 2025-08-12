@@ -1,0 +1,19 @@
+meta {
+  name: Get a Custom Assesment
+  type: http
+  seq: 35
+}
+
+get {
+  url: http://localhost:7000/application/assessments/get?applicationId=05b03186-26c5-471e-8364-804daf40f050
+  body: none
+  auth: none
+}
+
+params:query {
+  applicationId: 05b03186-26c5-471e-8364-804daf40f050
+}
+
+headers {
+  Authorization: Bearer c35bf7526decf6ad65b6f77e4952a16e:2cda92fec9e936bae33500e9dbfea6fe14340d108c2f65c18d3c2c3aa1b133e95f8f84aae1a849fa9cfc0fe7f9bc75bd5b1b0d1f33d72f85aa56a11223a505bea61f5e79bb9ae1619dc0956621e60c2720ef7014ae1b2c43a3e9b5d7dd4234a1cca9ab53f763403595672715d255fd51c52e600d33b92ec4052536ad7371578588c036def2c924aa124c40f3c952f2fe3c0d23edb45071c23cf5d42912a98721ef0a47ed3222b5e629e82504fd3c9554fc8590dd1cab9d11888310fe01e86c3d
+}

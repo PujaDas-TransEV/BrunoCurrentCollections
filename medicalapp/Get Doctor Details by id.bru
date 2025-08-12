@@ -1,0 +1,15 @@
+meta {
+  name: Get Doctor Details by id
+  type: http
+  seq: 18
+}
+
+post {
+  url: http://localhost:5000/doctors/getbyid
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorid: ac75030c-391d-449f-8ccf-2b21ac88c1f0
+}

@@ -1,0 +1,28 @@
+meta {
+  name: Update bill
+  type: http
+  seq: 91
+}
+
+post {
+  url: http://localhost:5000/billing/updatebill
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  billid: 8880e252-9065-4617-b63b-63e76f275eb7
+  purpose: Admission
+  room_type: private
+  treatment_type: surgery
+  treatment_duration_days: 5
+  medicine_charge: 30000
+  lab_charge: 1200
+  other_charges: 500
+  discount_percent: 10
+  insurance_provider: HealthCare Inc
+  insurance_coverage_percent: 50
+  payment_method: cash
+  payment_status: paid
+  notes: Updated charges after re-evaluation.
+}

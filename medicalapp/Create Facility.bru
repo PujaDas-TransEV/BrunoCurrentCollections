@@ -1,0 +1,23 @@
+meta {
+  name: Create Facility
+  type: http
+  seq: 42
+}
+
+post {
+  url: http://localhost:5000/facilityopscreate
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  department_name: Cardiology
+  department_details: Here all the cardiology tratment
+  department_hos_id: 105067ce-sxafc-7dc6e-b78c-g4123658
+  department_head_name: Priyangsu
+  department_officialemail: p@gmail.com
+  department_official_phoneno: 8523145695
+  department_status: open
+  department_opentime: 9 am
+  department_closetime: 6 pm
+}

@@ -1,0 +1,22 @@
+meta {
+  name: Reschedule an interview
+  type: http
+  seq: 43
+}
+
+patch {
+  url: http://localhost:7000/application/interviews/reschedule
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer 4f9cd432cb26cd164290af5d294fb5b0:130069f5b9acee55807dbeb08c164184cf2b707c19b0d783eab73c924959d0cef75f3b27596ae5242cc0ab450c6daa582d611a0f11f0443565b74e0ff6d9706b0e025e390d41c48d0cf403c0a2ce901c1104c06375b74aff391cc36fa70bab4e3e1277699d0346e38f84d566471e9664e8fd2c8863ab3864fce98e9ebce48f6d04c65001d08c5d4acafd120cde46d6f64657fba3595dc4235cc9ec2d741ac8a26f7037534c09b495809c9e78fe323244b5deebf54c8536788f5f6ae4cea0f8b2
+}
+
+body:json {
+  {
+    "applicationId":"511be4f0-8d5d-4ab3-a9f4-7b624f98e717",
+    "newDate":"2026-02-21"
+  }
+}

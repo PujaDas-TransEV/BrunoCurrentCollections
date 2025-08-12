@@ -1,0 +1,20 @@
+meta {
+  name: Labtest data
+  type: http
+  seq: 81
+}
+
+post {
+  url: http://localhost:5000/ops/labtestdata
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientid: a5ee3c57-eb7a-49a1-bce2-ee0f9f9e9a3d
+  labphyreportid: BsSDJK
+  patientsymptoms: Fever
+  doctorreferal: Alice dey
+  typeoftest: sugar, pressure test
+  finalreport: all ok
+}

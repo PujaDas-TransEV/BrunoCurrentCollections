@@ -1,0 +1,19 @@
+meta {
+  name: Notification Mark as read
+  type: http
+  seq: 115
+}
+
+post {
+  url: http://localhost:7000/notifications/mark-multiple-as-read
+  body: json
+  auth: none
+}
+
+headers {
+  Authorization: Bearer c8099941d7c049fd2adf2cdb2e848135:931c42a149024fcaa637317f64853fd05da6fc30a7606a71918784763c60b6ed082cc0ab8f6fd4a1ba9017fa91704ef50b15dfdcfeee5791eddb296f7507bba069332f65ba3677ff0c5b7f439335957b6813472c3b0429ef02fd6aaced68e35538eb80a6f03c460b7769af54945a233449679ac2fec938ea3d344db4e6503e0e91d5455d632ca05b22d628dc1b01114bcc8324ae0a15074b390ab7da7507857dc1d6c882d86879d30954d35262b4f4b33c3348f6b548bad05b368060d8eb2b00
+}
+
+body:json {
+  {"notificationIds":"c5a1c3ef-edb4-4cc2-9ec9-3f7fd19a7eae"}
+}

@@ -1,0 +1,20 @@
+meta {
+  name: Get attachments
+  type: http
+  seq: 118
+}
+
+post {
+  url: https://backend.jobapp.transev.site/messages/get-attachments
+  body: json
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer c545d57c38a49b8ac85230ae3c1c46ce:49c3ac300d1b5a530d70bac0092c4d971852b5eb8d48605fe984d5a98da58ff63840899050ddf963ddaa7fb687cbfde401cc7ba309aec0c17e6e50271d8f0c2d3f66382f5e4eb1640664d48efe6525129317f2bec3b785ee405ad334787863a28ef80904be32a5ab6eb101edcb0d561c8fb3a7b6f4b8dae07f0c8df7566b742a6b09c6f2606b6cd31d180bd1d4b6075b9150cb0c93b03e1fb56cca059932e40fb47d8af72d94bbad092d0bf48f1bf6af3345e56a39a06030d7883b5bdf17120c
+}
+
+body:json {
+  { "messageIds": ["d7d613c5-4b71-41a2-91e1-8ee3166e8848"] }
+  
+}

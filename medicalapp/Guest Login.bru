@@ -1,0 +1,23 @@
+meta {
+  name: Guest Login
+  type: http
+  seq: 96
+}
+
+post {
+  url: http://localhost:5000/guest/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "hospital_email": "hospital@example.com",
+    "hospital_mobile": "1234567890",
+    "patient_email": "transmogrify08@outlook.com",
+    "patient_mobile": "0987654321",
+    "otp":"765062"
+    
+   
+  }
+}

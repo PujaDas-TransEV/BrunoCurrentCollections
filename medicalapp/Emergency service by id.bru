@@ -1,0 +1,15 @@
+meta {
+  name: Emergency service by id
+  type: http
+  seq: 118
+}
+
+post {
+  url: http://localhost:5000/ops/emservicebyid
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  emserviceid: c6904cdd-380f-4174-b7d7-830501a874a2
+}

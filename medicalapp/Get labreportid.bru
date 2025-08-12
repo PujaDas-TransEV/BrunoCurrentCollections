@@ -1,0 +1,15 @@
+meta {
+  name: Get labreportid
+  type: http
+  seq: 84
+}
+
+post {
+  url: http://localhost:5000/labreport/labbyid
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  labreportid: 7d089fe7-1995-4de6-a010-7f1272fdfb59
+}

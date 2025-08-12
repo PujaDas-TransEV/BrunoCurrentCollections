@@ -1,0 +1,15 @@
+meta {
+  name: Unseen NotifyUpdate
+  type: http
+  seq: 109
+}
+
+post {
+  url: http://localhost:5000/notify/unseen/update
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  notificationuid: ab2e080d-868b-41e7-9820-33c65b858eae
+}

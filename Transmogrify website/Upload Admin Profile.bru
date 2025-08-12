@@ -1,0 +1,25 @@
+meta {
+  name: Upload Admin Profile
+  type: http
+  seq: 19
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/admin/profile-picture/upload
+  body: multipartForm
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiZjY0YjA1OGEtYWYzYS00OTAzLWIyOGEtNTc3Yzk5MmE3MDliIiwiZXhwIjoxNzQ0MTEwOTM4fQ.f5NmQf91DxdTaWCpkhMznXzb32i_GV6XIL-iCmYVemc
+  
+  
+}
+
+body:multipart-form {
+  file: @file(C:\Users\trans\OneDrive\Pictures\Screenshots\Screenshot (22).png)
+}
+
+body:file {
+  ~file: @file()
+}

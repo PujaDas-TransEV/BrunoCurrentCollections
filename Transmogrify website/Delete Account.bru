@@ -1,0 +1,15 @@
+meta {
+  name: Delete Account
+  type: http
+  seq: 49
+}
+
+delete {
+  url: http://{{BASE_URL_AND_PORT}}/users/delete
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiYTM2MjAwNDEtYWM3Mi00NjMxLTg3YzEtZjMxNjYyYjFhYTA1IiwiZXhwIjoxNzQ0NjkyMjAwfQ.DVZdNfFRmpLGViV7sr8hqsODDmiayomEjF0BhByAys4
+}

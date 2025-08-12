@@ -1,0 +1,15 @@
+meta {
+  name: Get profile picture
+  type: http
+  seq: 12
+}
+
+get {
+  url: http://{{BASE_URL_AND_PORT}}/users/profile-picture
+  body: none
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNTQ0M2IwZGYtZWExNy00MTJlLWE2ODUtZTJmMTE4NmNmMDNlIiwiZXhwIjoxNzQzODQ0MjkxfQ.Hre-zBidCCFvx5G9uu4JkDCgrBF1Or1bejeozAaqfTk
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Profile picture post
+  type: http
+  seq: 11
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/users/profile-picture/upload
+  body: multipartForm
+  auth: inherit
+}
+
+headers {
+  Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoiNTQ0M2IwZGYtZWExNy00MTJlLWE2ODUtZTJmMTE4NmNmMDNlIiwiZXhwIjoxNzQzODQ0MjkxfQ.Hre-zBidCCFvx5G9uu4JkDCgrBF1Or1bejeozAaqfTk
+}
+
+body:multipart-form {
+  file: @file(C:\Users\trans\OneDrive\Pictures\Screenshots\42792db5-978f-42f8-9b4b-f1e07db117a3.jpeg)
+}

@@ -1,0 +1,19 @@
+meta {
+  name: Get Mutual Friends
+  type: http
+  seq: 112
+}
+
+get {
+  url: http://localhost:7000/networking/mutual-friends?otherUserId=00d13f61-cd16-435a-a62d-14f5f683
+  body: none
+  auth: none
+}
+
+params:query {
+  otherUserId: 00d13f61-cd16-435a-a62d-14f5f683
+}
+
+headers {
+  Authorization: Bearer a2ecf02567cc23618e573c13b276ba20:66df44f0f6379cc93719d2249e9bdf1807df22098f86225ea8372766dbb9fb305687ba9821d56780beab6a7b408c1c58a9f1fcf4c1c3ec6a8fd86790b6a64eb3c02f5e3a2b4993ce8ff2e47383d4bc61c87018b51e8d4c576293be91f00649f2d4ca77e5ec8aafad3b57df0a9412877ac58d9c134b753705b92fdd29e8145919fb47f47bcbf0c79e7a6c07564b6080e7ee84ed10b7619fbc8586ec9cd75d4524d6489f20ba6dc3c961da0c9a436ff61ce7d4b738319cadef9182d13dd7191c45
+}

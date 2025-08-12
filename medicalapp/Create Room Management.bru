@@ -1,0 +1,18 @@
+meta {
+  name: Create Room Management
+  type: http
+  seq: 47
+}
+
+post {
+  url: http://localhost:5000/ops/roomfacilitycreate
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  ward_id: 47892991-3c50-41a2-94d0-1d8aeed10812
+  room_number: C103
+  room_type: Private 
+  capacity: 2
+}

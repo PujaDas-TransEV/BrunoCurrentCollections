@@ -1,0 +1,18 @@
+meta {
+  name: otp generate
+  type: http
+  seq: 15
+}
+
+post {
+  url: http://{{BASE_URL_AND_PORT}}/users/otp/generate
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email":"transmogrify08@outlook.com",
+    "purpose":"Mail Verification"
+  }
+}

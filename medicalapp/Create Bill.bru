@@ -1,0 +1,23 @@
+meta {
+  name: Create Bill
+  type: http
+  seq: 87
+}
+
+post {
+  url: http://localhost:5000/billing/createbill
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  patientemailid: transmogrify08@outlook.com
+  purpose: Appointment
+  discount_percent: 10
+  insurance_provider: Mahindra
+  insurance_coverage_percent: 2
+  payment_method: cash
+  notes: gfrd
+  treatmenttype: stomach pain
+  treatmentduration: 2
+}

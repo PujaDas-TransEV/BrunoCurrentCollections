@@ -1,0 +1,15 @@
+meta {
+  name: Get AppointmentDetails by Patientid
+  type: http
+  seq: 31
+}
+
+post {
+  url: http://localhost:5000/getappoinmentdetails
+  body: multipartForm
+  auth: none
+}
+
+body:multipart-form {
+  doctorid: ac75030c-391d-449f-8ccf-2b21ac88c1f0
+}
